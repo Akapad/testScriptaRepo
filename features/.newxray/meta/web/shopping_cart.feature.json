@@ -1,0 +1,6 @@
+{
+  "label": "E2E",
+  "execution": "Manual",
+  "criticality": "1",
+  "regression": "X"
+}
